@@ -2,9 +2,9 @@
   "name": "practica-final-devops",
   "version": "1.0.0",
   "description": "Aplicacion Hola Mundo con CI/CD, Docker y Render",
-  "main": "index.js",
+  "main": "Index.js",
   "scripts": {
-    "start": "node index.js",
+    "start": "node Index.js",
     "test": "jest"
   },
   "dependencies": {
